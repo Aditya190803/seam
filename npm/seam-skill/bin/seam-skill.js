@@ -78,7 +78,7 @@ if (!fs.existsSync(path.join(source, "seam-code-search", "SKILL.md"))) {
   process.exit(1);
 }
 
-const skillArgs = ["skills", "add", source, "--skill", "seam-code-search"];
+const skillArgs = ["--ignore-scripts", "skills@1.5.20", "add", source, "--skill", "seam-code-search"];
 
 if (hasFlag("--project") || hasFlag("-p")) {
   // skills.sh defaults to project scope.

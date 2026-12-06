@@ -20,16 +20,16 @@ classifiers = [
 ]
 requires-python = ">=3.12"
 dependencies = [
-    "fastmcp>=3.4.0",
-    "lancedb>=0.33.0",
-    "openai>=2.41.0",
-    "pydantic-settings>=2.14.1",
-    "qdrant-client>=1.16.0",
+    "fastmcp>=4.2.6",
+    "lancedb>=0.42.1",
+    "openai>=3.63.0",
+    "pydantic-settings>=2.16.4",
+    "qdrant-client>=1.20.0",
     "rich>=15.0.0",
-    "tree-sitter>=0.25.2",
-    "tree-sitter-language-pack>=1.8.1",
-    "typer>=0.26.7",
-    "watchdog>=6.0.0",
+    "tree-sitter>=0.27.0",
+    "tree-sitter-language-pack>=1.29.0",
+    "typer>=0.29.3",
+    "watchdog>=7.1.1",
 ]
 
 [project.urls]
@@ -50,8 +50,8 @@ packages = ["seam"]
 
 [dependency-groups]
 dev = [
-    "pytest>=9.0.1",
-    "ruff>=0.14.6",
+    "pytest>=9.2.0",
+    "ruff>=0.17.6",
 ]
 
 [tool.ruff]
