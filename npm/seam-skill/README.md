@@ -6,6 +6,8 @@ This package delegates installation to the [skills.sh](https://www.skills.sh/doc
 
 ## Install
 
+Requires Node.js 22.20.0 or newer.
+
 Global install to all skills.sh-supported agents:
 
 ```bash
